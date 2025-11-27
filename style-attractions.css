@@ -111,6 +111,7 @@ nav ul li a:hover{
 }
 
 .attraction-img{
+    position: relative;
    margin: 3px;
    border: 2px solid #ecebe9;
    border-radius: 5px;
@@ -138,6 +139,11 @@ nav ul li a:hover{
 .by-title::after{
    width: 570px;
    left: 200px;
+}
+
+.balbek-text-position{
+    position: relative;
+    top:-290px;
 }
 
 .si-title{
@@ -177,4 +183,9 @@ footer{
     background-color: #DFD0B8;
     color: #222831;
     margin-top: 50px;
+}
+
+footer a{
+    color: #222831; 
+    margin-left: 20px;
 }

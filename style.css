@@ -9,7 +9,7 @@ body{
 #preloader{
     position: fixed;
     background-image: url(https://upload.wikimedia.org/wikipedia/commons/b/b1/Loading_icon.gif) ;
-    height: 100vh;
+    height: 100%;
     width: 100vw;
     z-index: 1000;
     background-repeat: no-repeat;
@@ -186,5 +186,8 @@ footer{
     margin-top: 50px;
 }
 
-
+footer a{
+    color: #222831;
+    margin-left: 20px;
+}
 

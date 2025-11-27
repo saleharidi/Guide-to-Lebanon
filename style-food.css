@@ -111,6 +111,7 @@ nav ul li a:hover{
 }
 
 .food-img{
+   position: relative;
    margin: 3px;
    border: 2px solid #ecebe9;
    border-radius: 5px;
@@ -179,4 +180,9 @@ footer{
     background-color: #DFD0B8;
     color: #222831;
     margin-top: 50px;
+}
+
+footer a{
+    color: #222831; 
+    margin-left: 20px;
 }
